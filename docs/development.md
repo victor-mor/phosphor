@@ -78,3 +78,8 @@ The logs inside the container are `/tmp/phosphor-dev/logs/hyprland.log` and
   shell or a shell opened with its shell mode, not in other shells.
 - Key values are arguments to the container exec operation. They may be visible
   in the host process list or its logs; neither was tested.
+- These spec scenarios were not tested: Hyprland fails to start; a process survives a stop; `nmcli` or `wpctl` fails during the check.
+- OpenCode is installed without a version pin, so its version can change between image builds; v2.4.1 and then v2.4.2 were seen.
+- `start-dev.sh --shell` finds the container by the folder label only, so it could pick another container from the same folder.
+- `check-session.sh` prints FAIL for a failed line but does not give the reason.
+- Some key and plan changes were committed with the implementation in commit c4b3e50, not in a separate plan commit.

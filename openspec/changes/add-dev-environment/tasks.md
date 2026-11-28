@@ -124,6 +124,11 @@ Each check gives the expected result. Write the observed result next to it.
   not verified (unless 4.6 passes); Ubuntu packages not pinned; GPU device fixed; other hosts untested;
   keys exist only in shells opened by `start-dev.sh` (full start or `--shell`), not in other shells;
   key values are `devcontainer exec` arguments, maybe visible in the host process list or its logs (not tested).
+  These spec scenarios were not tested: Hyprland fails to start; a process survives a stop; `nmcli` or `wpctl` fails during the check.
+  OpenCode is installed without a version pin, so its version can change between image builds; v2.4.1 and then v2.4.2 were seen.
+  `start-dev.sh --shell` finds the container by the folder label only, so it could pick another container from the same folder.
+  `check-session.sh` prints FAIL for a failed line but does not give the reason.
+  Some key and plan changes were committed with the implementation in commit c4b3e50, not in a separate plan commit.
 - [x] 7.3 [agent] Create `dev/README.md` (pointer) and update the `README.md` status line.
 - [x] 7.4 [agent] Check: every command in `docs/development.md` matches an observed result above.
   Expected: no command without a recorded result.
