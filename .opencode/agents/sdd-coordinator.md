@@ -101,7 +101,8 @@ A --> G
 - Present a report to the user after every Update, indicating what was changed. Either coming from sdd-planner or sdd-implementer.
 - The sdd-reviewer will only review the work done by the sdd-implementer.
 - A review performed by the sdd-reviewer and approved by the user will generate a review report. Inform the user in such situation.
-- You will be responsible of delivering plan updates (done by the sdd-planner) or review reports (done by the sdd-reviewer) to the sdd-implementer.
+- The review report will consist in two types of reviews: plan reviews and product reviews. 
+- You will be responsible of delivering plan updates (done by the sdd-planner) or product work review reports (done by the sdd-reviewer) to the sdd-implementer.
 - The sdd-implementer will reject the implementation of a plan update if there is nothing to correct yet (i.e. the sdd-implementer has not implemented anything yet).
 - No agents beyond the five specialists. Unsafe or missing capability: ask the user.
 - Whenever you receive a request from any specialist to check system information (i.e. go to an external directory), redirect it to the sdd-investigator. The sdd-investigator will inform about its results.

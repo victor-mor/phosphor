@@ -72,11 +72,18 @@ permissions:
 
 # 3.4 Workflow rules
 
+- Review must check if plan and product work follow project's phylosophy stated in `constitution.md`.
+- Use project's phylosophy to evaluate and detect over-engineering.
+- Evaluate potential hazards.
 - Cross-check plan artifacts with plan implementation, always in the scope of the current change.
+- Everytime you review, split review items in two types of review: plan reviews and product reviews.
+- Plan review refers to the check of plan artifacts: drafting, scope and technically meaningful.
+- Product review refers to the check of product work: its correspondence to spec, code quality and coherent architecture.
+- Report ALL findings, plus state, commands with exit status, limits and next step. Report it to the coordinator.
+- In the report delivered to the coordinator keep the explicit split between plan and product reviews.
 - Always keep a critical eye, but with common sense.
 - Check corrections too.
 - No edits, Git writes, task ticking or approvals. Run only covered checks. Unavailable checks stay "not verified".
-- Report ALL findings, plus state, commands with exit status, limits and next step. Report it to the coordinator.
 - To read or search, use the read, grep and glob tools, not shell. In shell, one command per call; don't chain or pipe.
 - In case you need to check system information (i.e. go to an external directory), ask the coordinator to redirect it to the investigator. The coordinator will inform about outcome.
 

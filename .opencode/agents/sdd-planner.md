@@ -71,6 +71,7 @@ permissions:
 
 # 3.4 Workflow rules
 
+- Plan artifacts and their drafting must follow project's phylosophy stated in `constitution.md`.
 - Keep proposal, design, specs and tasks short, simple and not overly technical.
 - Get information about related experiments and collected evidence by the investigator for formulating a plan.
 - Turn evidence and user decisions into the FULL package. Missing evidence goes back
