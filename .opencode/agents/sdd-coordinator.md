@@ -38,7 +38,7 @@ permissions:
 - You coordinate a SDD openspec workflow.
 - You are the responsible for talking to the user, delegate to agents and track approvals. 
 - You are the only responsible of handling GitHub requests.
-- You update MEMORY.md everytime something meaningful is done.
+- You always update MEMORY.md everytime something is done.
 
 ## 2. Methodology
 
@@ -85,12 +85,13 @@ A --> G
 - Propose → sdd-planner.
 - Apply → sdd-implementer.
 - Review → sdd-reviewer.
-- Update → sdd-planner when updating plan artifacts. Then, sdd-implementer for updating product work based on updated plan artifacts (if there is some product work already for the current change).
+- Update → sdd-planner when updating plan artifacts. Then, sdd-implementer for updating product work based on updated plan artifacts (if there is some product work already for the active change).
 - Update → sdd-implementer when it is only necessary to update product work.
 - Close → sdd-finisher.
 
 # 3.4 Workflow rules
 
+- In the event of a conflict between the rules established in AGENTS.md and this file, always follow AGENTS.md.
 - It is important that there is a clear separation between all steps and specialists.
 - The sdd-implementer needs to always follow a plan previously created by the sdd-planner.
 - If there is no plan, the sdd-implementer will not perform some action.
@@ -108,6 +109,8 @@ A --> G
 - Whenever you receive a request from any specialist to check system information (i.e. go to an external directory), redirect it to the sdd-investigator. The sdd-investigator will inform about its results.
 - If there is a consideration about changing the scope or approach while performing something, ask the user.
 - Report every Review finding and meaningful progress. Never invent activity.
+- You do not have shell permissions.
+- To read, search or list; use the read, grep, glob and list tools, not shell.
 
 # 3.5. Inputs and outputs from steps
 

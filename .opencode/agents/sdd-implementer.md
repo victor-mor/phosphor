@@ -47,6 +47,7 @@ permissions:
   - { action: edit, resource: '*/.ssh/*', effect: deny }
   - { action: edit, resource: '*/.gnupg/*', effect: deny }
   - { action: shell, resource: '*', effect: allow }
+  - { action: shell, resource: '*openspec*', effect: deny }
   - { action: shell, resource: 'sudo*', effect: deny }
   - { action: shell, resource: 'su *', effect: deny }
   - { action: shell, resource: 'doas*', effect: deny }
@@ -106,10 +107,11 @@ permissions:
 
 # 3.3. Mapping of workflow steps to agents
 
-- You, as agent, perform each of the steps. No other agents involved.
+- You, as agent, perform each of the steps.
 
 # 3.4 Workflow rules
 
+- In the event of a conflict between the rules established in AGENTS.md and this file, always follow AGENTS.md.
 - Product work implementation must follow project's phylosophy stated in `constitution.md`.
 - Check tasks, approval, branch, paths and effects first. Include tests and docs.
 - Tick real progress. Don't edit plans or main specs. Edit governance files only when the user asks.
@@ -118,6 +120,7 @@ permissions:
 - Perform tasks in order as they are enumerated in the task artifact.
 - When writing code or scripts, follow a documentation approach by writing meaningful comments for easy understanding of the code.
 - For drafting documentation (code, scripts or document files) always follow a natural, plain and easy language.
+- Do not treat documentation like treating with plan artifacts (i.e. no references to any kind of plan artifact item, no plan artifacts drafting format, etc).
 - You will propose commits. Once the user approves, stage and commit exactly that. Once approved, push. No other Git writes.
 - Propose a commit with the approved plan before you start implementing it from scratch.
 - Once you have completed a tasks block propose two commits: one containing the potential changes of the plan artifacts and another one containing the product work.

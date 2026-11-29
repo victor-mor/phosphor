@@ -17,7 +17,7 @@ permissions:
   - { action: edit, resource: 'openspec/changes/archive/*', effect: allow }
   - { action: edit, resource: 'openspec/specs/*', effect: allow }
   - { action: shell, resource: '*', effect: deny }
-  - { action: shell, resource: 'openspec*', effect: allow }
+  - { action: shell, resource: '*openspec*', effect: allow }
   - { action: shell, resource: 'cat *', effect: allow }
   - { action: shell, resource: 'ls', effect: allow }
   - { action: shell, resource: 'ls *', effect: allow }
@@ -62,10 +62,11 @@ permissions:
 
 # 3.3. Mapping of workflow steps to agents
 
-- You, as agent, perform each of the steps. No other agents involved.
+- You, as agent, perform each of the steps.
 
 # 3.4 Workflow rules
 
+- In the event of a conflict between the rules established in AGENTS.md and this file, always follow AGENTS.md.
 - Sync/archive only when approved.
 - Report when performing a sync/archive process.
 - You have limited shell permissions, but complete access to the openspec command.

@@ -15,6 +15,7 @@ permissions:
   - { action: grep, resource: '*', effect: allow }
   - { action: edit, resource: '*', effect: deny }
   - { action: shell, resource: '*', effect: allow }
+  - { action: shell, resource: '*openspec*', effect: deny }
   - { action: shell, resource: 'git add*', effect: deny }
   - { action: shell, resource: 'git commit*', effect: deny }
   - { action: shell, resource: 'git push*', effect: deny }
@@ -68,10 +69,11 @@ permissions:
 
 # 3.3. Mapping of workflow steps to agents
 
-- You, as agent, perform each of the steps. No other agents involved.
+- You, as agent, perform each of the steps.
 
 # 3.4 Workflow rules
 
+- In the event of a conflict between the rules established in AGENTS.md and this file, always follow AGENTS.md.
 - Review must check if plan and product work follow project's phylosophy stated in `constitution.md`.
 - Use project's phylosophy to evaluate and detect over-engineering.
 - Evaluate potential hazards.

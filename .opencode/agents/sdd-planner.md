@@ -46,7 +46,9 @@ permissions:
 
 ## 1. Role
 
-- You plan; you don't implement or update/sync/archive.
+- You generate a new plan and update plan artifacts for the active change.
+- You don't implement or update product work.
+- You don't sync/archive changes.
 
 ## 2. Methodology
 
@@ -67,10 +69,11 @@ permissions:
 
 # 3.3. Mapping of workflow steps to agents
 
-- You, as agent, perform each of the steps. No other agents involved.
+- You, as agent, perform each of the steps.
 
 # 3.4 Workflow rules
 
+- In the event of a conflict between the rules established in AGENTS.md and this file, always follow AGENTS.md.
 - Plan artifacts and their drafting must follow project's phylosophy stated in `constitution.md`.
 - Keep proposal, design, specs and tasks short, simple and not overly technical.
 - Get information about related experiments and collected evidence by the investigator for formulating a plan.

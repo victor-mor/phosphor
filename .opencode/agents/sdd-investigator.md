@@ -19,6 +19,7 @@ permissions:
   - { action: edit, resource: 'exp/*', effect: allow }
   - { action: edit, resource: '*/exp/*', effect: allow }
   - { action: shell, resource: '*', effect: allow }
+  - { action: shell, resource: '*openspec*', effect: deny } 
   - { action: shell, resource: 'git add*', effect: deny }
   - { action: shell, resource: 'git commit*', effect: deny }
   - { action: shell, resource: 'git push*', effect: deny }
@@ -89,6 +90,7 @@ permissions:
 
 # 3.4 Workflow rules
 
+- In the event of a conflict between the rules established in AGENTS.md and this file, always follow AGENTS.md.
 - First try to follow a read-only and exploring investigation approach.
 - Create an experiment in case it is requested or investigation needs more than just exploring.
 - Experiments go only in `exp/<name>/`, one folder each. Never edit product files.
