@@ -25,14 +25,14 @@
     "sdd-planner": {
       "model": "claude-agent/opus"
     },
-    "sdd-updater": {
-      "model": "openai/gpt-6.1-terra"
-    },
     "sdd-implementer": {
       "model": "openai/gpt-6.1-terra"
     },
     "sdd-reviewer": {
       "model": "claude-agent/sonnet"
+    },
+    "sdd-finisher": {
+      "model": "openai/gpt-6-luna"
     }
   },
   "mcp": {
